@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2f5ef">
+    <title>Science Practice Paper</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="./" aria-label="Science practice home">
+        <span class="wordmark-mark" aria-hidden="true">S</span>
+        <span>FIELDNOTES <small>SCIENCE / 08</small></span>
+      </a>
+      <div class="topbar-meta"><span class="live-dot"></span> SIX CHAPTERS <span class="meta-divider">/</span> 50 QUESTIONS</div>
+      <div class="topbar-actions">
+        <button class="quiet-button" id="export-results-button" type="button" hidden>Export Excel (<span id="results-count">0</span>)</button>
+        <button class="quiet-button" id="reset-button" type="button" title="Restart this paper">
+          <span aria-hidden="true">&#8635;</span> Reset paper
+        </button>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">YOUR SCIENCE WORKBOOK <span class="eyebrow-line"></span></p>
+          <h1 id="page-title">Practice <em>paper</em></h1>
+          <p class="intro-copy">A fresh mix from all six chapters. Take it at your own pace.</p>
+        </div>
+        <div class="paper-stamp" aria-label="18 questions, all chapters">
+          <span class="stamp-number">50</span>
+          <span class="stamp-label">QUESTIONS<br>ALL CHAPTERS</span>
+        </div>
+      </section>
+
+      <section id="student-view" class="student-view" aria-labelledby="student-title">
+        <div class="student-card">
+          <p class="eyebrow">OFFLINE PRACTICE <span class="eyebrow-line"></span></p>
+          <h2 id="student-title">Start your paper</h2>
+          <p>Enter the student details to include this result in the combined Excel workbook.</p>
+          <form id="student-form" class="student-form">
+            <div class="student-field">
+              <label for="student-name">Student name</label>
+              <input id="student-name" name="studentName" type="text" maxlength="80" autocomplete="name" required>
+            </div>
+            <div class="student-field">
+              <label for="student-class">Class / section</label>
+              <input id="student-class" name="className" type="text" maxlength="40" required>
+            </div>
+            <button class="primary-button" type="submit">Start practice paper</button>
+          </form>
+          <p class="student-note">The 30-minute timer starts with the paper. Completed results stay in this browser until you export them. No server or internet connection is needed.</p>
+        </div>
+      </section>
+
+      <section id="quiz-view" aria-label="Practice test" hidden>
+        <div class="progress-section">
+          <div class="progress-copy">
+            <div>
+              <span class="progress-title">Paper progress</span>
+              <span id="progress-label" class="progress-label">0 of 50 answered</span>
+            </div>
+            <div class="timer-wrap" id="timer-wrap" hidden>
+              <span class="timer-label">TIME LEFT</span>
+              <span class="exam-timer" id="exam-timer" role="timer" aria-label="Time remaining" aria-live="off">30:00</span>
+            </div>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Questions answered" aria-valuemin="0" aria-valuemax="50" aria-valuenow="0" id="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <div class="progress-foot"><span>START</span><span id="skipped-label">0 skipped</span><span>FINISH</span></div>
+        </div>
+
+        <div class="workspace-grid">
+          <section class="question-column" aria-live="polite">
+            <div id="question-content"></div>
+            <div class="question-actions">
+              <button class="text-action" id="skip-button" type="button"><span aria-hidden="true">&#8594;</span> Skip for later</button>
+              <div class="action-right">
+                <button class="finish-button" id="finish-button" type="button" disabled>Finish paper <span aria-hidden="true">&#8599;</span></button>
+                <button class="next-button" id="next-button" type="button">Next question <span aria-hidden="true">&#8594;</span></button>
+              </div>
+            </div>
+            <p class="finish-hint" id="finish-hint">Answer or skip every question to finish the paper.</p>
+          </section>
+
+          <aside class="navigator" aria-label="Question navigator">
+            <div class="navigator-heading">
+              <div><p class="eyebrow">PAPER MAP</p><h2>Question list</h2></div>
+              <span class="navigator-count" id="navigator-count">01 / 18</span>
+            </div>
+            <div class="question-grid" id="question-grid"></div>
+            <div class="legend">
+              <span><i class="legend-dot answered"></i>Answered</span>
+              <span><i class="legend-dot skipped"></i>Skipped</span>
+              <span><i class="legend-dot current"></i>Current</span>
+            </div>
+            <div class="chapter-list-wrap">
+              <p class="eyebrow">QUESTION MIX</p>
+              <ol class="chapter-list" id="type-list"></ol>
+            </div>
+            <div class="chapter-list-wrap">
+              <p class="eyebrow">CHAPTER MIX</p>
+              <ol class="chapter-list" id="chapter-list"></ol>
+            </div>
+            <p class="save-note"><span aria-hidden="true">&#9679;</span> Your paper is saved on this device.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="results-view" class="results-view" hidden aria-live="polite"></section>
+    </main>
+
+    <footer class="page-footer">
+      <span>SCIENCE / GRADE 08</span>
+      <span>LEARN BY LOOKING CLOSER</span>
+    </footer>
+
+    <script src="questions.js"></script>
+    <script src="node_modules/exceljs/dist/exceljs.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

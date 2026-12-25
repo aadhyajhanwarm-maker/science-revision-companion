@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2f5ef">
+    <title>Science Revision Companion</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="./" aria-label="Science revision companion home">
+        <span class="wordmark-mark" aria-hidden="true">S</span>
+        <span>FIELDNOTES <small>REVISION / 08</small></span>
+      </a>
+      <div class="topbar-meta"><span class="live-dot"></span> STUDY AT YOUR PACE <span class="meta-divider">/</span> OFFLINE</div>
+      <a class="quiet-button" href="../index.html">Practice paper <span aria-hidden="true">&#8599;</span></a>
+    </header>
+
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">YOUR SCIENCE WORKBOOK <span class="eyebrow-line"></span></p>
+          <h1 id="page-title">Revision <em>companion</em></h1>
+          <p class="intro-copy">Review a chapter, then test your memory with its flashcards.</p>
+        </div>
+        <div class="paper-stamp" aria-label="Question bank flashcard count">
+          <span class="stamp-number" id="total-card-count">--</span>
+          <span class="stamp-label">FLASHCARDS<br>FROM YOUR BANK</span>
+        </div>
+      </section>
+
+      <p id="registration-configuration-status" class="registration-configuration-status" role="status" hidden></p>
+
+      <section id="registration-gate" class="registration-gate" aria-label="Student registration" hidden>
+        <div id="registration-form-stage" class="registration-form-stage">
+          <div class="registration-copy">
+            <p class="eyebrow">BEFORE YOU START <span class="eyebrow-line"></span></p>
+            <h2 id="registration-title">Student registration</h2>
+            <p>Submit the form. Then check your submission here to continue.</p>
+            <p id="registration-privacy-notice" class="registration-privacy-notice"></p>
+            <a id="registration-form-link" class="registration-form-link" target="_blank" rel="noopener noreferrer" hidden>Open the form in a new tab</a>
+            <label class="registration-consent">
+              <input id="registration-consent" type="checkbox">
+              <span id="registration-consent-text"></span>
+            </label>
+          </div>
+          <div class="registration-form-wrap">
+            <iframe
+              id="registration-form-frame"
+              class="registration-form-frame"
+              title="Student registration Google Form"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              hidden></iframe>
+            <p id="registration-check-status" class="registration-check-status" role="status">After submitting the form, choose Check submission.</p>
+            <button class="primary-button" id="check-submission-button" type="button" disabled>Check submission</button>
+          </div>
+        </div>
+        <section id="registration-confirmed-stage" class="registration-confirmed-stage" aria-labelledby="registration-confirmed-title" hidden>
+          <p class="eyebrow">FORM SUBMISSION VERIFIED <span class="eyebrow-line"></span></p>
+          <h2 id="registration-confirmed-title">Submission confirmed</h2>
+          <p>The matching response was received by Google Forms. You can now continue to revision.</p>
+          <button class="primary-button" id="continue-button" type="button" disabled>Continue to revision</button>
+        </section>
+      </section>
+
+      <section id="bank-overview" class="bank-overview" aria-labelledby="bank-overview-title" hidden>
+        <div class="bank-overview-heading">
+          <div>
+            <p class="eyebrow">QUESTION BANK <span class="eyebrow-line"></span></p>
+            <h2 id="bank-overview-title">At a glance</h2>
+          </div>
+          <p class="bank-overview-copy">Cards in each chapter, grouped by question type.</p>
+        </div>
+        <div id="bank-infographic" class="bank-infographic" aria-label="Flashcards by chapter and question type"></div>
+        <div id="type-legend" class="type-legend" aria-label="Question type totals"></div>
+      </section>
+
+      <section id="study-layout" class="study-layout" aria-label="Chapter revision" hidden>
+        <aside class="chapter-picker">
+          <label class="eyebrow" for="chapter-select">CHOOSE A CHAPTER</label>
+          <select id="chapter-select"></select>
+          <p class="chapter-count" id="chapter-card-count"></p>
+          <section class="summary-panel" aria-labelledby="summary-title">
+            <p class="eyebrow">QUICK REVIEW</p>
+            <h2 id="summary-title">Key ideas</h2>
+            <p class="summary-source">Revision points gathered from this chapter’s question-bank explanations.</p>
+            <ul id="summary-list" class="summary-list" aria-live="polite"></ul>
+          </section>
+        </aside>
+
+        <section class="flashcard-section" aria-labelledby="flashcards-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">ACTIVE RECALL <span class="eyebrow-line"></span></p>
+              <h2 id="flashcards-title">Flashcards</h2>
+            </div>
+            <button class="secondary-button" id="shuffle-button" type="button">Shuffle cards</button>
+          </div>
+
+          <article class="flashcard" aria-live="polite" aria-atomic="true">
+            <div class="card-topline">
+              <span class="chapter-kicker" id="card-type"></span>
+              <span class="card-progress" id="card-progress"></span>
+            </div>
+            <div class="card-content">
+              <h3 id="card-prompt"></h3>
+              <div class="card-statements" id="card-statements" hidden></div>
+              <div class="card-answer" id="card-answer" hidden>
+                <p class="eyebrow">ANSWER</p>
+                <p class="answer-text" id="answer-text"></p>
+                <p class="explanation" id="answer-explanation"></p>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="primary-button" id="reveal-button" type="button" aria-expanded="false">Reveal answer</button>
+            </div>
+          </article>
+
+          <nav class="card-navigation" aria-label="Flashcard navigation">
+            <button class="secondary-button" id="previous-button" type="button"><span aria-hidden="true">&#8592;</span> Previous</button>
+            <p id="navigation-hint" class="navigation-hint">Try to recall the answer before revealing it.</p>
+            <button class="next-button" id="next-button" type="button">Next card <span aria-hidden="true">&#8594;</span></button>
+          </nav>
+          <p id="empty-state" class="empty-state" hidden>No flashcards are available for this chapter.</p>
+        </section>
+      </section>
+
+      <section id="infographic-section" class="infographic-section" aria-labelledby="infographic-section-title" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PRINTABLE CHAPTER GUIDE <span class="eyebrow-line"></span></p>
+            <h2 id="infographic-section-title">Chapter infographic</h2>
+          </div>
+          <button class="secondary-button print-button" id="print-infographic-button" type="button">Print A4 infographic</button>
+        </div>
+        <article id="chapter-infographic" class="chapter-infographic" aria-live="polite"></article>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>SCIENCE / GRADE 08</span>
+      <span>LEARN BY LOOKING CLOSER</span>
+    </footer>
+
+    <script src="../questions.js"></script>
+    <script src="registration-config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,171 @@
+window.CHAPTERS = [
+  {
+    id: 'pressure', number: '06', title: 'Pressure, Winds, Storms, and Cyclones', shortTitle: 'Pressure & storms', questions: [
+      { id: 'p01', prompt: 'A school bag has the same weight, but its wide straps feel more comfortable than narrow straps. Why?', options: ['The weight is spread over a larger area, so pressure is lower.', 'Wide straps reduce the weight of the books.', 'The force of gravity becomes weaker.', 'Narrow straps create less contact with the shoulder.'], correct: 0, explanation: 'Pressure is force per unit area. Spreading the same force over a larger area lowers the pressure.' },
+      { id: 'p02', prompt: 'Which expression gives pressure when a force acts perpendicular to a surface?', options: ['Force divided by area', 'Area divided by force', 'Force multiplied by area', 'Mass divided by volume'], correct: 0, explanation: 'Pressure is the force acting on each unit of area: pressure = force / area.' },
+      { id: 'p03', prompt: 'Why does a sharp pin enter a surface more easily than a blunt pin when pushed with the same force?', options: ['Its smaller tip area creates greater pressure.', 'Its smaller tip area creates less pressure.', 'The force disappears at the tip.', 'The sharp pin has no mass.'], correct: 0, explanation: 'The same force acting on a smaller area produces greater pressure.' },
+      { id: 'p04', prompt: 'What is atmospheric pressure?', options: ['Pressure exerted by the air around us', 'The pressure of ocean water only', 'The force exerted by sunlight', 'The pressure inside a solid object'], correct: 0, explanation: 'Air has mass and exerts pressure on surfaces in all directions.' },
+      { id: 'p05', prompt: 'What usually causes air near a warm surface to rise?', options: ['It becomes warmer, expands, and becomes less dense.', 'It becomes colder and heavier.', 'It loses all of its pressure.', 'Earth stops pulling it downward.'], correct: 0, explanation: 'Warmed air expands and becomes less dense, so it rises while cooler air moves in.' },
+      { id: 'p06', prompt: 'When air moves from one place to another, we experience it as:', options: ['Wind', 'A shadow', 'A tide', 'A reflection'], correct: 0, explanation: 'Wind is moving air, commonly produced by differences in air pressure.' },
+      { id: 'p07', prompt: 'In the chapter demonstration, fast-moving air over a paper strip makes the strip rise. Which idea does this show?', options: ['Faster-moving air can have lower pressure.', 'Faster-moving air always has higher pressure.', 'Air cannot exert a force.', 'Paper is attracted to moving air.'], correct: 0, explanation: 'The pressure above the strip falls as air moves faster, so the greater pressure below pushes it upward.' },
+      { id: 'p08', prompt: 'Which condition is associated with the centre of a cyclone?', options: ['A region of low air pressure', 'A region with no air', 'A region of permanently high pressure', 'A region without wind'], correct: 0, explanation: 'Cyclones form around a low-pressure region toward which surrounding air moves.' },
+      { id: 'p09', prompt: 'Which is a sensible safety action during a thunderstorm?', options: ['Go indoors and stay away from open fields and isolated trees.', 'Stand under a tall tree for shelter.', 'Fly a kite to watch the wind.', 'Touch metal railings outdoors.'], correct: 0, explanation: 'A substantial indoor shelter is safer than exposed locations or isolated trees during lightning.' }
+    ]
+  },
+  {
+    id: 'solute', number: '09', title: 'The Amazing World of Solutes, Solvents, and Solutions', shortTitle: 'Solutes & solutions', questions: [
+      { id: 's01', prompt: 'In a glass of salt water, which substance is the solute?', options: ['Salt', 'Water', 'The glass', 'The whole mixture'], correct: 0, explanation: 'The solute is the substance that dissolves; water is the solvent in this mixture.' },
+      { id: 's02', prompt: 'A uniform mixture of a solute and a solvent is called a:', options: ['Solution', 'Suspension', 'Pure element', 'Sediment'], correct: 0, explanation: 'A solution is a uniform mixture in which the solute is distributed through the solvent.' },
+      { id: 's03', prompt: 'What does it mean when a salt solution is saturated at a particular temperature?', options: ['It cannot dissolve more salt under those conditions.', 'It contains no dissolved salt.', 'All the water has evaporated.', 'The salt has changed into a gas.'], correct: 0, explanation: 'A saturated solution has dissolved the maximum amount of solute possible at that temperature.' },
+      { id: 's04', prompt: 'Which statement best describes an unsaturated solution?', options: ['More solute can still dissolve in it at that temperature.', 'It always contains visible undissolved solute.', 'It has no solvent.', 'It must be hot.'], correct: 0, explanation: 'An unsaturated solution has not reached its dissolving limit.' },
+      { id: 's05', prompt: 'Compared with a dilute solution, a concentrated solution has:', options: ['More solute in a given amount of solution.', 'Less solute in every amount of solution.', 'No solvent at all.', 'A lower temperature by definition.'], correct: 0, explanation: 'Concentration compares the amount of solute in a fixed quantity of solution.' },
+      { id: 's06', prompt: 'What commonly happens to the solubility of many solid solutes in water as the water gets warmer?', options: ['It increases.', 'It always becomes zero.', 'It is unchanged for every solid.', 'It becomes the same as the density.'], correct: 0, explanation: 'For many solids, more solute can dissolve in a fixed amount of warmer water.' },
+      { id: 's07', prompt: 'What usually happens to the solubility of a gas in water when the water is warmed?', options: ['It decreases.', 'It always doubles.', 'It becomes unlimited.', 'It changes into a solid.'], correct: 0, explanation: 'Gases are generally less soluble in warmer water, which is why warm water can hold less dissolved gas.' },
+      { id: 's08', prompt: 'Which formula defines density?', options: ['Mass divided by volume', 'Volume divided by mass', 'Mass multiplied by volume', 'Force divided by area'], correct: 0, explanation: 'Density describes how much mass is present in a given volume.' },
+      { id: 's09', prompt: 'An object floats in water when its average density is:', options: ['Less than the density of water.', 'Greater than the density of water.', 'Exactly zero in every case.', 'Unrelated to the density of water.'], correct: 0, explanation: 'An object with lower average density than the liquid can float in it.' }
+    ]
+  },
+  {
+    id: 'light', number: '10', title: 'Light: Mirrors and Lenses', shortTitle: 'Light & lenses', questions: [
+      { id: 'l01', prompt: 'Which spherical mirror curves inward at its reflecting surface?', options: ['Concave mirror', 'Convex mirror', 'Plane mirror', 'Transparent mirror'], correct: 0, explanation: 'A concave mirror has a reflecting surface that curves inward.' },
+      { id: 'l02', prompt: 'Which image is typically seen in the outward-curved side of a shiny spoon?', options: ['An erect, smaller image', 'An inverted, larger image in every position', 'No image at any distance', 'An image that is always the same size'], correct: 0, explanation: 'The spoon\'s outward-curved surface acts like a convex mirror and gives an erect, diminished image.' },
+      { id: 'l03', prompt: 'Why are convex mirrors useful as vehicle side-view mirrors?', options: ['They show a wider area behind the vehicle.', 'They make every object appear larger.', 'They absorb light from behind the vehicle.', 'They form only inverted images.'], correct: 0, explanation: 'A convex mirror gives a wider field of view, though the images appear smaller.' },
+      { id: 'l04', prompt: 'What happens to parallel rays that strike a concave mirror?', options: ['They reflect toward a focus in front of the mirror.', 'They spread as if from a focus behind the mirror.', 'They pass straight through the mirror.', 'They turn into parallel rays without reflecting.'], correct: 0, explanation: 'A concave mirror can bring parallel reflected rays together at its principal focus.' },
+      { id: 'l05', prompt: 'Which statement describes the law of reflection?', options: ['The angle of incidence equals the angle of reflection.', 'The angle of incidence is always zero.', 'Reflected light has no direction.', 'The mirror absorbs every incident ray.'], correct: 0, explanation: 'For reflection, the angle of incidence is equal to the angle of reflection.' },
+      { id: 'l06', prompt: 'Which lens is thicker at the centre than at its edges?', options: ['Convex lens', 'Concave lens', 'Plane glass sheet', 'Both kinds of lens always'], correct: 0, explanation: 'A convex lens bulges outward and is thicker at its centre.' },
+      { id: 'l07', prompt: 'A convex lens is also described as a converging lens because it:', options: ['Can bring parallel light rays together.', 'Always spreads parallel rays apart.', 'Reflects every ray like a mirror.', 'Stops light from passing through.'], correct: 0, explanation: 'A convex lens refracts parallel rays so they meet near its principal focus.' },
+      { id: 'l08', prompt: 'A concave lens generally makes parallel rays:', options: ['Diverge as if they came from a focus on the same side.', 'Converge to a point behind the lens.', 'Reflect back along their path.', 'Stop at the surface of the lens.'], correct: 0, explanation: 'A concave lens is a diverging lens; the rays spread after passing through it.' },
+      { id: 'l09', prompt: 'What is the principal axis of a spherical mirror?', options: ['The straight line through its pole and centre of curvature.', 'The curved edge of the mirror.', 'Any ray that hits the mirror.', 'The shaded back surface only.'], correct: 0, explanation: 'The principal axis is the reference line through the pole and centre of curvature.' }
+    ]
+  },
+  {
+    id: 'time', number: '11', title: 'Keeping Time with the Skies', shortTitle: 'Time & the skies', questions: [
+      { id: 't01', prompt: 'Why does the Moon appear to change shape over a month?', options: ['We see changing portions of its sunlit half as it moves around Earth.', 'Earth casts a shadow on it every night.', 'The Moon changes from a sphere into a flat disc.', 'Clouds permanently cover different parts of it.'], correct: 0, explanation: 'The Moon is spherical and reflects sunlight; its changing position changes how much of the bright half we see.' },
+      { id: 't02', prompt: 'What is the waxing phase of the Moon?', options: ['The visible bright portion is increasing.', 'The visible bright portion is decreasing.', 'The Moon is moving farther from Earth every day.', 'The Moon is hidden by Earth\'s shadow.'], correct: 0, explanation: 'During waxing, the illuminated portion visible from Earth grows.' },
+      { id: 't03', prompt: 'During which phase does the Moon appear as a full bright circle?', options: ['Full Moon', 'New Moon', 'First crescent only', 'Solar eclipse'], correct: 0, explanation: 'At full Moon, the visible side of the Moon appears fully illuminated.' },
+      { id: 't04', prompt: 'About how long is one lunar month, as described in the chapter?', options: ['29.5 days', '7 days', '12 hours', '365 days'], correct: 0, explanation: 'The chapter describes a lunar month as about 29.5 days.' },
+      { id: 't05', prompt: 'A calendar based mainly on the phases of the Moon is called a:', options: ['Lunar calendar', 'Solar calendar', 'Weather calendar', 'Tidal clock'], correct: 0, explanation: 'A lunar calendar uses the Moon\'s cycle to organize months.' },
+      { id: 't06', prompt: 'What does a luni-solar calendar use to keep time?', options: ['Both lunar months and the solar year.', 'Only the daily temperature.', 'Only the rotation of Earth each day.', 'The orbit of an artificial satellite only.'], correct: 0, explanation: 'Luni-solar calendars combine observations of the Moon with the solar year.' },
+      { id: 't07', prompt: 'What is one important use of artificial satellites?', options: ['Observing Earth and helping with communication or navigation.', 'Making the Moon produce its own light.', 'Stopping Earth from rotating.', 'Replacing all ground-based measurements.'], correct: 0, explanation: 'Satellites are used for tasks such as observing Earth, communication, and navigation.' },
+      { id: 't08', prompt: 'Why can the Moon sometimes be visible during the daytime?', options: ['It reflects sunlight and can be above the horizon while the Sun is up.', 'It produces a brighter light than the Sun.', 'Earth\'s shadow makes it glow.', 'It is visible only during a lunar eclipse.'], correct: 0, explanation: 'The Moon can be in the daytime sky and reflect enough sunlight to be seen.' },
+      { id: 't09', prompt: 'What causes a lunar eclipse?', options: ['Earth moves between the Sun and the Moon, casting its shadow on the Moon.', 'The Moon moves between the Sun and Earth.', 'The Moon stops reflecting sunlight permanently.', 'The Sun passes behind the Moon every month.'], correct: 0, explanation: 'A lunar eclipse occurs when the Moon passes through Earth\'s shadow.' }
+    ]
+  },
+  {
+    id: 'nature', number: '12', title: 'How Nature Works in Harmony', shortTitle: 'Nature & ecosystems', questions: [
+      { id: 'n01', prompt: 'In a habitat, what are biotic components?', options: ['The living organisms', 'The non-living surroundings only', 'The weather patterns only', 'The rocks and water only'], correct: 0, explanation: 'Biotic components are living things; abiotic components are non-living parts of the habitat.' },
+      { id: 'n02', prompt: 'Which is an abiotic component of a pond habitat?', options: ['Water', 'Fish', 'Algae', 'Insects'], correct: 0, explanation: 'Water is non-living, so it is an abiotic component.' },
+      { id: 'n03', prompt: 'What is an ecosystem?', options: ['Living organisms interacting with one another and with their non-living surroundings.', 'A group made up of rocks only.', 'A single food chain with no surroundings.', 'Any place where people live.'], correct: 0, explanation: 'An ecosystem includes organisms, their surroundings, and the interactions among them.' },
+      { id: 'n04', prompt: 'Two bird species rely on the same limited fruit supply. What kind of interaction may occur?', options: ['Competition', 'Mutualism', 'Decomposition', 'Pollination only'], correct: 0, explanation: 'Organisms competing for the same limited resource are in competition.' },
+      { id: 'n05', prompt: 'In a food chain, what does an arrow usually show?', options: ['The direction in which food energy moves.', 'The direction an animal must walk.', 'The size of each organism.', 'The age of each organism.'], correct: 0, explanation: 'Arrows show the transfer of food and energy from one organism to another.' },
+      { id: 'n06', prompt: 'What important role do decomposers play in nature?', options: ['They break down dead matter and help return nutrients to the environment.', 'They create sunlight for plants.', 'They stop all organisms from competing.', 'They turn rocks directly into animals.'], correct: 0, explanation: 'Decomposers break down dead organisms and waste, returning nutrients to ecosystems.' },
+      { id: 'n07', prompt: 'What may happen when a change in one part of an ecosystem affects other parts?', options: ['It can trigger a chain of effects through the ecosystem.', 'It can affect only the organism that changed.', 'It always improves every population.', 'It has no effect on food relationships.'], correct: 0, explanation: 'Ecosystem components are connected, so a change can lead to further changes.' },
+      { id: 'n08', prompt: 'How can a healthy ecosystem help farms?', options: ['Pollinators and natural nutrient cycles can support crop growth.', 'It removes the need for sunlight.', 'It guarantees that no insects visit crops.', 'It prevents all changes in rainfall.'], correct: 0, explanation: 'Healthy ecosystems provide services such as pollination and nutrient cycling that benefit farms.' },
+      { id: 'n09', prompt: 'Why can clearing forests make human-wildlife encounters more likely?', options: ['It reduces habitat and can push animals toward farms and villages.', 'It gives every animal more space.', 'It creates new water sources in forests.', 'It stops animals from needing food.'], correct: 0, explanation: 'Habitat loss and changes to food or water availability can drive wildlife into human-used areas.' }
+    ]
+  },
+  {
+    id: 'earth', number: '13', title: 'Our Home: Earth, a Unique Life-Sustaining Planet', shortTitle: 'Earth & life', questions: [
+      { id: 'e01', prompt: 'Where is nearly all life on Earth found, compared with the whole planet?', options: ['In a thin layer at or near the surface.', 'Uniformly through the inner core.', 'Only high above the atmosphere.', 'Only beneath the ocean floor.'], correct: 0, explanation: 'The chapter compares the life-supporting crust to the thin skin of an apple.' },
+      { id: 'e02', prompt: 'Which set includes conditions that help Earth support life?', options: ['Suitable air, liquid water, and sunlight.', 'No atmosphere, no water, and no energy.', 'Only a large size.', 'A surface made entirely of metal.'], correct: 0, explanation: 'Air, water, and sunlight are among the essential conditions that support life on Earth.' },
+      { id: 'e03', prompt: 'How does Earth\'s magnetic field help protect life?', options: ['It deflects many charged particles from the Sun.', 'It creates oxygen from rocks.', 'It prevents Earth from orbiting the Sun.', 'It makes every place on Earth equally warm.'], correct: 0, explanation: 'Earth\'s magnetic field helps shield the planet from charged particles in the solar wind.' },
+      { id: 'e04', prompt: 'Why does Earth\'s position in the solar system matter for life?', options: ['It helps allow temperatures at which liquid water can exist on the surface.', 'It means Earth receives no sunlight.', 'It makes Earth the largest planet.', 'It prevents the presence of an atmosphere.'], correct: 0, explanation: 'Earth receives an amount of solar energy that helps maintain conditions suitable for liquid water.' },
+      { id: 'e05', prompt: 'What does soil provide that is important for many plants?', options: ['A place for roots, water, and mineral nutrients.', 'A replacement for sunlight.', 'Only oxygen for leaves.', 'A way to stop all microorganisms.'], correct: 0, explanation: 'Soil supports plant roots and supplies water and minerals needed for growth.' },
+      { id: 'e06', prompt: 'Why are plants, animals, and microorganisms important to life on Earth?', options: ['They are connected parts of ecosystems and help maintain life processes.', 'They all perform exactly the same role.', 'They remove the need for water.', 'They prevent Earth from changing.'], correct: 0, explanation: 'Different organisms contribute to food webs, nutrient cycling, and ecosystem balance.' },
+      { id: 'e07', prompt: 'What is asexual reproduction?', options: ['Reproduction involving one parent without the joining of sex cells.', 'Reproduction that always needs two parents.', 'A process that occurs only in animals.', 'The seasonal movement of organisms.'], correct: 0, explanation: 'Asexual reproduction can produce offspring from one parent without fusion of sex cells.' },
+      { id: 'e08', prompt: 'What happens in sexual reproduction?', options: ['Sex cells from parents join to begin the development of offspring.', 'An organism makes offspring by splitting without sex cells.', 'A plant grows without needing any cells.', 'A species changes its habitat.'], correct: 0, explanation: 'Sexual reproduction involves the joining of sex cells.' },
+      { id: 'e09', prompt: 'Which is a human-caused threat that can disturb life-supporting ecosystems?', options: ['Habitat destruction and pollution.', 'The presence of soil minerals.', 'The daily cycle of sunlight.', 'Natural pollination.'], correct: 0, explanation: 'Activities such as habitat destruction and pollution can threaten biodiversity and ecosystem balance.' }
+    ]
+  }
+];
+
+window.EXTRA_QUESTION_BANK = {
+  trueFalse: [
+    ['tf01', 'pressure', 'Pressure is the force acting per unit area.', true, 'Pressure is defined as force divided by area.'],
+    ['tf02', 'pressure', 'For the same force, increasing the contact area increases pressure.', false, 'For the same force, increasing area reduces pressure.'],
+    ['tf03', 'pressure', 'Moving air is called wind.', true, 'Wind is air moving from one place to another.'],
+    ['tf04', 'pressure', 'Warm air near the ground can rise because it becomes less dense.', true, 'Warming makes air expand and become less dense.'],
+    ['tf05', 'solute', 'In a salt-water solution, water is usually the solute.', false, 'Salt is the solute and water is the solvent.'],
+    ['tf06', 'solute', 'A saturated solution can dissolve more solute at the same temperature.', false, 'A saturated solution has reached its dissolving limit at that temperature.'],
+    ['tf07', 'solute', 'Density is mass divided by volume.', true, 'Density is calculated by dividing mass by volume.'],
+    ['tf08', 'solute', 'Many gases become more soluble in water as it gets warmer.', false, 'The solubility of many gases decreases as water warms.'],
+    ['tf09', 'light', 'A convex mirror has a reflecting surface that curves outward.', true, 'A convex mirror curves outward at its reflecting surface.'],
+    ['tf10', 'light', 'A convex lens is thicker at its centre than at its edges.', true, 'A convex lens bulges outward and is thicker in the middle.'],
+    ['tf11', 'light', 'The angle of incidence is equal to the angle of reflection.', true, 'This is the law of reflection.'],
+    ['tf12', 'light', 'A concave lens brings parallel light rays together.', false, 'A concave lens diverges parallel rays.'],
+    ['tf13', 'time', 'The Moon shines by reflecting sunlight.', true, 'The Moon does not make its own visible light; it reflects sunlight.'],
+    ['tf14', 'time', 'The bright portion of the Moon grows during its waning phase.', false, 'The bright portion decreases while the Moon is waning.'],
+    ['tf15', 'time', 'A lunar month is about 29.5 days.', true, 'The chapter gives the lunar month as about 29.5 days.'],
+    ['tf16', 'time', 'A luni-solar calendar uses only the daily rotation of Earth.', false, 'A luni-solar calendar combines lunar months and the solar year.'],
+    ['tf17', 'nature', 'Living parts of a habitat are called biotic components.', true, 'Biotic components are living organisms.'],
+    ['tf18', 'nature', 'Decomposers help return nutrients from dead matter to the environment.', true, 'Decomposers break down dead matter and recycle nutrients.'],
+    ['tf19', 'earth', 'Nearly all life on Earth is found throughout the planet\'s inner core.', false, 'Life is concentrated in a thin layer at or near Earth\'s surface.'],
+    ['tf20', 'earth', 'Earth\'s magnetic field helps deflect many charged particles from the Sun.', true, 'The magnetic field provides protection from many solar charged particles.']
+  ],
+  oneWord: [
+    ['ow01', 'pressure', 'What is the force per unit area called?', ['pressure'], 'Pressure is force per unit area.'],
+    ['ow02', 'pressure', 'What do we call moving air?', ['wind'], 'Moving air is wind.'],
+    ['ow03', 'pressure', 'What kind of pressure region is found near the centre of a cyclone?', ['low', 'low pressure'], 'Cyclones form around a low-pressure region.'],
+    ['ow04', 'pressure', 'What is the instrument commonly used to measure air pressure?', ['barometer'], 'A barometer measures atmospheric pressure.'],
+    ['ow05', 'solute', 'In a solution, what is the substance that dissolves called?', ['solute'], 'The solute dissolves in the solvent.'],
+    ['ow06', 'solute', 'What is the mass per unit volume of a substance called?', ['density'], 'Density is mass divided by volume.'],
+    ['ow07', 'solute', 'What do we call a solution that can still dissolve more solute?', ['unsaturated', 'unsaturated solution'], 'An unsaturated solution can dissolve more solute at that temperature.'],
+    ['ow08', 'solute', 'What is the substance that dissolves a solute called?', ['solvent'], 'The solvent dissolves the solute.'],
+    ['ow09', 'light', 'What is an inward-curving spherical mirror called?', ['concave mirror', 'concave'], 'A concave mirror curves inward at its reflecting surface.'],
+    ['ow10', 'light', 'What is the point where parallel reflected rays meet called?', ['focus', 'principal focus'], 'Parallel rays reflected by a concave mirror meet at its focus.'],
+    ['ow11', 'light', 'Which lens is thicker in the middle and converges light?', ['convex lens', 'convex'], 'A convex lens is thicker at the centre and can converge light.'],
+    ['ow12', 'light', 'What is the straight reference line through a spherical mirror\'s pole and centre called?', ['principal axis'], 'The principal axis passes through the pole and centre of curvature.'],
+    ['ow13', 'time', 'What is the Moon phase when its bright portion is increasing called?', ['waxing'], 'The visible bright portion increases during waxing.'],
+    ['ow14', 'time', 'What is the day called when the Moon appears fully bright?', ['full moon', 'purnima'], 'The full Moon day is also called Purnima.'],
+    ['ow15', 'time', 'What kind of calendar is based mainly on the Moon\'s phases?', ['lunar', 'lunar calendar'], 'A lunar calendar follows lunar months.'],
+    ['ow16', 'time', 'What natural satellite orbits Earth?', ['moon', 'the moon'], 'The Moon is Earth\'s natural satellite.'],
+    ['ow17', 'nature', 'What are the non-living components of a habitat called?', ['abiotic', 'abiotic components'], 'Abiotic components are the non-living parts of a habitat.'],
+    ['ow18', 'nature', 'What organisms break down dead matter in an ecosystem?', ['decomposers', 'decomposer'], 'Decomposers break down dead matter and waste.'],
+    ['ow19', 'earth', 'What is the thin outer solid layer of Earth called?', ['crust', 'earth crust'], 'Earth\'s crust is the thin outer layer where life exists.'],
+    ['ow20', 'earth', 'What process produces offspring from one parent without joining sex cells?', ['asexual reproduction', 'asexual'], 'Asexual reproduction does not involve the joining of sex cells.']
+  ],
+  fillBlank: [
+    ['fb01', 'pressure', 'Pressure equals force divided by ___.', ['area'], 'Pressure is force per unit area.'],
+    ['fb02', 'pressure', 'Air moving from a high-pressure area toward a lower-pressure area creates ___.', ['wind'], 'Wind is moving air produced by pressure differences.'],
+    ['fb03', 'pressure', 'Warm air expands, becomes less dense, and tends to ___.', ['rise'], 'Warm, less-dense air tends to rise.'],
+    ['fb04', 'pressure', 'The calm central region of a cyclone is called its ___.', ['eye', 'the eye'], 'The central calm region of a cyclone is its eye.'],
+    ['fb05', 'solute', 'A uniform mixture of solute and solvent is called a ___.', ['solution'], 'A solution is a uniform mixture.'],
+    ['fb06', 'solute', 'The maximum amount of solute that dissolves in a fixed amount of solvent is its ___.', ['solubility'], 'Solubility describes the maximum amount that dissolves under stated conditions.'],
+    ['fb07', 'solute', 'Density is calculated by dividing mass by ___.', ['volume'], 'Density equals mass divided by volume.'],
+    ['fb08', 'solute', 'A solution that has reached its dissolving limit is called ___.', ['saturated', 'saturated solution'], 'A saturated solution cannot dissolve more solute at that temperature.'],
+    ['fb09', 'light', 'A mirror with an outward-curving reflecting surface is a ___ mirror.', ['convex'], 'A convex mirror curves outward.'],
+    ['fb10', 'light', 'The angle of incidence equals the angle of ___.', ['reflection'], 'The law of reflection equates these two angles.'],
+    ['fb11', 'light', 'A lens that spreads parallel rays apart is a ___ lens.', ['concave'], 'A concave lens diverges parallel rays.'],
+    ['fb12', 'light', 'The point where parallel rays meet after passing through a converging lens is its ___.', ['focus', 'principal focus'], 'A convex lens brings parallel rays toward its focus.'],
+    ['fb13', 'time', 'The Moon appears bright because it reflects light from the ___.', ['sun'], 'The Moon reflects sunlight.'],
+    ['fb14', 'time', 'The bright part of the Moon decreases during the ___ phase.', ['waning'], 'The visible bright part decreases as the Moon wanes.'],
+    ['fb15', 'time', 'A lunar month lasts about ___ days.', ['29.5', '29.5 days'], 'A lunar month is about 29.5 days.'],
+    ['fb16', 'time', 'A calendar combining lunar months with the solar year is called ___.', ['luni-solar', 'luni solar', 'luni-solar calendar'], 'Luni-solar calendars combine lunar and solar cycles.'],
+    ['fb17', 'nature', 'Living components of a habitat are called ___ components.', ['biotic'], 'Biotic means living.'],
+    ['fb18', 'nature', 'A sequence showing who eats whom is called a food ___.', ['chain'], 'A food chain shows feeding relationships.'],
+    ['fb19', 'earth', 'Earth\'s thin outer layer where life is found is the ___.', ['crust'], 'The crust is the thin outer layer of Earth.'],
+    ['fb20', 'earth', 'The process in which sex cells join is ___ reproduction.', ['sexual'], 'Sexual reproduction involves the joining of sex cells.']
+  ],
+  assertionReason: [
+    ['ar01', 'pressure', 'Broad bag straps feel more comfortable than narrow straps.', 'Broad straps spread the same force over a larger area.', 0, 'Both statements are true, and spreading force over a larger area reduces pressure.'],
+    ['ar02', 'pressure', 'A sharp pin enters a surface more easily than a blunt pin.', 'The sharp tip has a smaller area, so the same force creates greater pressure.', 0, 'Both statements are true, and the reason explains the greater pressure at the sharp tip.'],
+    ['ar03', 'pressure', 'Warm air near the ground can rise.', 'Warm air expands and becomes less dense.', 0, 'Both statements are true, and lower density explains why warm air rises.'],
+    ['ar04', 'pressure', 'Cyclones form around a low-pressure region.', 'Air moves toward regions of lower pressure.', 0, 'Both statements are true, and air moving toward low pressure helps form cyclone winds.'],
+    ['ar05', 'solute', 'Salt water is a uniform mixture.', 'Salt is distributed throughout the water when it dissolves.', 0, 'Both statements are true, and even distribution explains why the mixture is uniform.'],
+    ['ar06', 'solute', 'A saturated solution may contain undissolved solute.', 'The solvent has reached its dissolving limit at that temperature.', 0, 'Both statements are true, and reaching the dissolving limit explains why extra solute remains.'],
+    ['ar07', 'solute', 'An object less dense than water can float in water.', 'Its average density is lower than the density of the water.', 0, 'Both statements are true, and the density comparison explains floating.'],
+    ['ar08', 'solute', 'Many gases are less soluble in warm water.', 'Heating usually decreases the solubility of gases in water.', 0, 'Both statements are true, and the reason explains the observation.'],
+    ['ar09', 'light', 'A convex mirror gives an erect, diminished image.', 'A convex mirror curves outward and provides a wide field of view.', 1, 'Both statements are true, but the wide field of view does not explain image orientation and size.'],
+    ['ar10', 'light', 'A concave mirror can form an enlarged image when an object is close to it.', 'The reflecting surface of a concave mirror curves inward.', 1, 'Both statements are true, but the inward curve alone does not explain the image size at that object position.'],
+    ['ar11', 'light', 'The angle of incidence equals the angle of reflection.', 'Light obeys the law of reflection at a reflecting surface.', 0, 'Both statements are true, and the reason states the law that explains the assertion.'],
+    ['ar12', 'light', 'A concave lens spreads parallel rays apart.', 'A concave lens is thinner at the centre than at the edges.', 0, 'Both statements are true, and its shape makes it a diverging lens.'],
+    ['ar13', 'time', 'The Moon can sometimes be seen in the daytime.', 'The Moon reflects sunlight and may be above the horizon during daytime.', 0, 'Both statements are true, and the reason explains daytime visibility.'],
+    ['ar14', 'time', 'The Moon has phases over a month.', 'We see different portions of its sunlit half as it moves around Earth.', 0, 'Both statements are true, and the changing view explains the phases.'],
+    ['ar15', 'time', 'A lunar month is shorter than a solar year.', 'A lunar month is about 29.5 days.', 0, 'Both statements are true, and the stated duration supports the assertion.'],
+    ['ar16', 'time', 'Artificial satellites can help observe Earth.', 'Instruments on satellites can collect information about Earth.', 0, 'Both statements are true, and satellite instruments explain their observational use.'],
+    ['ar17', 'nature', 'Removing forest habitat can increase wildlife encounters near farms.', 'Animals may move toward human areas when habitat, food, or water is lost.', 0, 'Both statements are true, and the reason describes how habitat loss leads to encounters.'],
+    ['ar18', 'nature', 'Decomposers are important in ecosystems.', 'They break down dead matter and help recycle nutrients.', 0, 'Both statements are true, and nutrient recycling explains their importance.'],
+    ['ar19', 'earth', 'Earth can support liquid water at its surface.', 'Earth receives suitable energy from the Sun and has an atmosphere.', 0, 'Both statements are true, and these conditions help maintain surface water.'],
+    ['ar20', 'earth', 'Earth\'s magnetic field helps protect life.', 'It deflects many charged particles arriving from the Sun.', 0, 'Both statements are true, and the reason explains the protective role.']
+  ]
+};
